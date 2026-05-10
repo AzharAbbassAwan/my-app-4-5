@@ -1,7 +1,7 @@
 export default function page() {
     return (
         <div>
-            Hello from hello page!
+            <h1>Hello World</h1>
         </div>
     )
 }

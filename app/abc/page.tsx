@@ -2,7 +2,7 @@
 export default function page() {
     return (
         <div>
-            Hello from abc
+            <h1>Hello from abc page</h1>
             <Link href="/abc/hello">Go to hello page</Link>
         </div>
     )
